@@ -1,0 +1,16 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv
+.DS_Store
+
+# Networks saved by save_inp / modify_network when the source folder is not writable
+workspace/
+
+# epyt leftovers
+en[0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z]
+*_temp.txt
+*_temp.inp
+*_temp.bin
